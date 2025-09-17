@@ -1,13 +1,14 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
-import CounterApp from './CounterApp';
-import ColorChanger from './ColorChanger';
+import React from 'react';
+import { StyleSheet } from 'react-native';
+import Comment from './Comment';
+import ChatScreen from './ChatScreen';
+
 export default function App() {
   return (
-    <View style={styles.container}>
-<CounterApp/>
-<ColorChanger/>
-    </View>
+    <SafeAreaView style={styles.container}>
+      <Comment/>
+      <ChatScreen/>
+    </SafeAreaView>
   );
 }
 
@@ -15,7 +16,5 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
+  }
 });
